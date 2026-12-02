@@ -80,5 +80,16 @@ export class PortfolioComponent {
       git_hub: 'GitHub',
       link_git_hub: 'https://github.com/dampolo/startinkrypto'
     },
+        {
+      id: 5,
+      image: "assets/img/quiz-word.png",
+      project_name: 'Quiz Word',
+      language: 'React | Python | Django',
+      description: 'MY_PROJECTS.PROJECT_7',
+      test: 'Live test',
+      test_link: 'https://www.quiz-word.com/',
+      git_hub: 'GitHub',
+      link_git_hub: 'https://github.com/dampolo/quizwordfrontend'
+    },
   ]
 }
