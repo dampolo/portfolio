@@ -6,5 +6,32 @@
         <img class="arrow-blue" src="assets/img/arrow-blue.svg" alt="arrow-blue"/>
     </a>
   </div>
-  <div class="privacy-policy-content" [innerHTML]="'CONTACT.PRIVACY_POLICY' | translate"></div>
+  <div class="privacy-policy-content">
+    <h3>{{ 'FOOTER.PRIVACY_POLICY' | translate }}</h3>
+
+    <h4>{{ 'PRIVACY_POLICY_PAGE.CONTROLLER_TITLE' | translate }}</h4>
+    <p>
+      {{ 'LEGAL_NOTICE_PAGE.NAME' | translate }}<br>
+      {{ 'LEGAL_NOTICE_PAGE.STREET' | translate }}<br>
+      {{ 'LEGAL_NOTICE_PAGE.CITY' | translate }}<br>
+      {{ 'LEGAL_NOTICE_PAGE.EMAIL_LABEL' | translate }}
+      <a [href]="'mailto:' + ('LEGAL_NOTICE_PAGE.EMAIL_ADDRESS' | translate)">{{ 'LEGAL_NOTICE_PAGE.EMAIL_ADDRESS' | translate }}</a>
+    </p>
+
+    <h4>{{ 'PRIVACY_POLICY_PAGE.HOSTING_TITLE' | translate }}</h4>
+    <p>{{ 'PRIVACY_POLICY_PAGE.HOSTING_TEXT' | translate }}</p>
+
+    <h4>{{ 'PRIVACY_POLICY_PAGE.CONTACT_TITLE' | translate }}</h4>
+    <p>{{ 'PRIVACY_POLICY_PAGE.CONTACT_TEXT' | translate }}</p>
+    <p>{{ 'PRIVACY_POLICY_PAGE.CONTACT_LEGAL_BASIS' | translate }}</p>
+    <p>{{ 'PRIVACY_POLICY_PAGE.CONTACT_RETENTION' | translate }}</p>
+
+    <h4>{{ 'PRIVACY_POLICY_PAGE.LINKS_TITLE' | translate }}</h4>
+    <p>{{ 'PRIVACY_POLICY_PAGE.LINKS_TEXT' | translate }}</p>
+
+    <h4>{{ 'PRIVACY_POLICY_PAGE.RIGHTS_TITLE' | translate }}</h4>
+    <p>{{ 'PRIVACY_POLICY_PAGE.RIGHTS_TEXT' | translate }}</p>
+    <p>{{ 'PRIVACY_POLICY_PAGE.OBJECTION_TEXT' | translate }}</p>
+    <p>{{ 'PRIVACY_POLICY_PAGE.COMPLAINT_TEXT' | translate }}</p>
+  </div>
 </section>

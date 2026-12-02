@@ -68,17 +68,32 @@
     "FORM_MESSAGE": "Your message",
     "FORM_MESSAGE_REQUIED": "Your message is empty.",
     "PRIVACY_1": "I've read the",
-    "PRIVACY_2": "privacy policy",
-    "PRIVACY_3": "and agree to the processing of my data as outlined.",
-    "PRIVACY_POLICY": "<h3>Privacy Policy</h3><h4>Welcome to my website</h4><p>Protecting your personal data is important to me. This privacy policy describes how I collect, use, and protect your data.</p><h4>Contact Form</h4><p>If you use the contact form on my website, the data you provide (name, email address, and message) will be used solely for the purpose of contacting you. This data will not be shared with third parties.</p><h4>Use of Data</h4><p>The collected data is used exclusively for the following purposes:</p><ul><li>Contacting you and responding to your inquiries.</li><li>Registering and using the project pages.</li></ul><h4>Project Pages</h4><h5>Join Project</h5><p>This is a task manager modeled after a Kanban board. There is an option for registration, login, and guest access. This data is used only for demonstration purposes to view the project.</p><h5>El Pollo Loco</h5><p>A game developed in JavaScript. No registration is required here.</p><h4>Data Sharing</h4><p>Your personal data will not be shared with third parties unless required by law.</p><h4>Note on German Law</h4><p>This privacy policy refers to the legal provisions of the German Data Protection Act (GDPR).</p><p>If you have any questions or concerns about data protection, you can contact me via email at <a href='mailto:contact@damianpoloczek.com'>contact&#64;damianpoloczek.com</a>.</p>"
+    "PRIVACY_2": "Privacy policy",
+    "PRIVACY_3": ".",
+    "PRIVACY_REQUIRED": "Please confirm that you have read the privacy policy."
   },
   "FOOTER": {
     "LEGAL_NOTICE": "Legal notice",
-    "PRIVACY_POLICY": "Legal notice",
+    "PRIVACY_POLICY": "Privacy policy",
     "LOGO": "Logo",
     "GITHUB": "GitHub",
     "E_MAIL": "E-Mail",
     "LINKEDIN": "LinkedIn"
+  },
+  "PRIVACY_POLICY_PAGE": {
+    "CONTROLLER_TITLE": "Data controller",
+    "HOSTING_TITLE": "Hosting and website access",
+    "HOSTING_TEXT": "This website and the contact mailbox are hosted by ALL-INKL.COM – Neue Medien Münnich, owner René Münnich, Hauptstraße 68, 02742 Friedersdorf, Germany. When you visit the site, the hosting provider processes technical data such as your IP address and the requested URL to deliver the website. The legal basis is Article 6(1)(f) GDPR. My legitimate interest is to provide a secure and reliable website.",
+    "CONTACT_TITLE": "Contact form and email",
+    "CONTACT_TEXT": "The contact form sends your name, email address and message to the contact mailbox hosted by ALL-INKL.COM. If you email me directly, I process your email address and the information in your message. I use this data to respond to your enquiry and handle follow-up questions.",
+    "CONTACT_LEGAL_BASIS": "Article 6(1)(b) GDPR applies if responding to you is necessary to perform a contract or take steps you request before entering into a contract. For other enquiries, the legal basis is my legitimate interest in responding to you (Article 6(1)(f) GDPR).",
+    "CONTACT_RETENTION": "I delete your enquiry once I have finished handling it, unless I am legally required to retain it. Where a legal retention obligation applies, the legal basis is Article 6(1)(c) GDPR.",
+    "LINKS_TITLE": "Links to other websites",
+    "LINKS_TEXT": "This policy covers the portfolio website. If you follow a link to a project website or another service, refer to that website’s privacy notice.",
+    "RIGHTS_TITLE": "Your rights",
+    "RIGHTS_TEXT": "Subject to the conditions set out in the GDPR, you have the right to access, correct or erase your data, restrict its processing and receive it in a portable format (Articles 15 to 18 and 20 GDPR).",
+    "OBJECTION_TEXT": "If I process data on the basis of a legitimate interest, you may object on grounds relating to your particular situation (Article 21 GDPR).",
+    "COMPLAINT_TEXT": "You also have the right to lodge a complaint with a data protection supervisory authority (Article 77 GDPR)."
   },
   "LEGAL_NOTICE_PAGE": {
     "TITLE": "Legal Notice",
