@@ -4,8 +4,11 @@
   margin-top: 7.3125rem;
   margin-bottom: 100px;
   max-width: 1440px;
-  
+
   .impressum-content {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
     a {
       text-decoration: none;
       h1 {
@@ -24,9 +27,7 @@
       font-size: 15px;
     }
   }
-  
 }
-
 
 .impressum {
   .to-top {
