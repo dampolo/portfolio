@@ -7,6 +7,42 @@
     
     </div>
     
-    <div class="impressum-content" [innerHTML]="'FOOTER.LEGAL_NOTICE_PAGE' | translate"></div>
+    <div class="impressum-content">
+        <a href="imprint" class="h1">
+            <h1>{{ 'LEGAL_NOTICE_PAGE.TITLE' | translate }}</h1>
+        </a>
+        <p>{{ 'LEGAL_NOTICE_PAGE.LEGAL_BASIS' | translate }}</p>
+        <p>
+            {{ 'LEGAL_NOTICE_PAGE.NAME' | translate }}<br>
+            {{ 'LEGAL_NOTICE_PAGE.STREET' | translate }}<br>
+            {{ 'LEGAL_NOTICE_PAGE.CITY' | translate }}<br><br>
+        </p>
+        <p>
+            <strong>{{ 'LEGAL_NOTICE_PAGE.REPRESENTED_BY' | translate }}</strong><br>
+            {{ 'LEGAL_NOTICE_PAGE.REPRESENTATIVE_NAME' | translate }}<br><br>
+        </p>
+        <p>
+            <strong>{{ 'LEGAL_NOTICE_PAGE.KONTAKT' | translate }}</strong><br>
+            {{ 'LEGAL_NOTICE_PAGE.PHONE_LABEL' | translate }} {{ 'LEGAL_NOTICE_PAGE.PHONE_NUMBER' | translate }}<br>
+            {{ 'LEGAL_NOTICE_PAGE.EMAIL_LABEL' | translate }}
+            <a [href]="'mailto:' + ('LEGAL_NOTICE_PAGE.EMAIL_ADDRESS' | translate)">{{ 'LEGAL_NOTICE_PAGE.EMAIL_ADDRESS' | translate }}</a>
+        </p>
+        <br>
+        <p>
+            <strong>{{ 'LEGAL_NOTICE_PAGE.DISCLAIMER' | translate }}</strong><br><br>
+            <strong>{{ 'LEGAL_NOTICE_PAGE.CONTENT_LIABILITY_TITLE' | translate }}</strong><br><br>
+            {{ 'LEGAL_NOTICE_PAGE.CONTENT_LIABILITY_TEXT' | translate }}<br><br>
+            <strong>{{ 'LEGAL_NOTICE_PAGE.LINK_LIABILITY_TITLE' | translate }}</strong><br><br>
+            {{ 'LEGAL_NOTICE_PAGE.LINK_LIABILITY_TEXT' | translate }}<br><br>
+            <strong>{{ 'LEGAL_NOTICE_PAGE.DATA_PROTECTION_TITLE' | translate }}</strong><br><br>
+            {{ 'LEGAL_NOTICE_PAGE.DATA_PROTECTION_TEXT' | translate }}<br>
+            {{ 'LEGAL_NOTICE_PAGE.DATA_TRANSMISSION_TEXT' | translate }}<br>
+            {{ 'LEGAL_NOTICE_PAGE.UNSOLICITED_ADVERTISING_TEXT' | translate }}<br>
+        </p>
+        <br>
+        {{ 'LEGAL_NOTICE_PAGE.ATTRIBUTION_PREFIX' | translate }}
+        <a href="https://www.impressum-generator.de">{{ 'LEGAL_NOTICE_PAGE.ATTRIBUTION_GENERATOR' | translate }}</a>
+        {{ 'LEGAL_NOTICE_PAGE.ATTRIBUTION_CONNECTOR' | translate }}
+        <a href="https://www.kanzlei-hasselbach.de/standorte/frankfurt/" rel="nofollow">{{ 'LEGAL_NOTICE_PAGE.ATTRIBUTION_PROVIDER' | translate }}</a>
+    </div>
 </section>
-     
